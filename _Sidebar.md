@@ -1,5 +1,5 @@
  * 🏠[Home](https://github.com/ramazankilimci/graphiti/wiki)
- * ⏳[Meeting Minutes](https://github.com/ramazankilimci/graphiti/wiki/Meeting-Notes)
+ * ⏳[Meeting Notes](https://github.com/ramazankilimci/graphiti/wiki/Meeting-Notes)
  * 🔍[Research](https://github.com/ramazankilimci/graphiti/wiki/Research) 
  * 🔨[Deployment](https://github.com/ramazankilimci/graphiti/wiki/Deployment)
  * 🖨[Final Report](https://github.com/ramazankilimci/graphiti/wiki/Final-Report)
