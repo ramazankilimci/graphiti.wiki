@@ -18,4 +18,4 @@
 
 ### Deployment:
 ***
-#### You will find the usage of the model under this link. [local deployment]https://github.com/ramazankilimci/graphiti/wiki/Deployment) of the project. ✔
+#### You will find the usage of the model under [this part](https://github.com/ramazankilimci/graphiti/wiki/Deployment) of the project. ✔
