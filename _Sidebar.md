@@ -1,4 +1,4 @@
- * 🏠[Home](https://github.com/Swe574-Group4/Swe574-Group4/wiki)
+ * 🏠[Home](https://github.com/ramazankilimci/graphiti/wiki)
  * ⏳[Meeting Minutes](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Meeting-Minutes)
  * 🔍[Setup and Research](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Setup-and-Research) 
 * 🔨Deployment
