@@ -1,0 +1,1 @@
+You can access weekly meeting notes from below links.
